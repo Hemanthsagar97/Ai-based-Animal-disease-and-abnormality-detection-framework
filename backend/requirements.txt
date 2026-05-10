@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+ultralytics
+tensorflow
+pillow
+numpy
+scikit-learn
+bing-image-downloader

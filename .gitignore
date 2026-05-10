@@ -1,0 +1,18 @@
+# General
+__pycache__/
+*.py[cod]
+.env
+venv/
+.vscode/
+
+# Dependencies
+node_modules/
+
+# Dataset and Models (Too large for GitHub standard)
+dataset/
+models/disease_classifier.h5
+# We allow other small files in models/ like json, but block the big h5
+# If you successfully set up Git LFS, you can remove the line above.
+
+# Frontend build
+frontend/dist/
